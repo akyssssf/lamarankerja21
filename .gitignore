@@ -3,3 +3,5 @@ takeout-*.zip
 *.mbox
 app.src.html
 _build/
+cv_new/
+.DS_Store
